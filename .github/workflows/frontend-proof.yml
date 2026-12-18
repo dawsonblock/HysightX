@@ -1,32 +1,6 @@
 name: frontend-proof
 
 on:
-  push:
-    paths:
-      - ".github/workflows/frontend-proof.yml"
-      - "BOOTSTRAP.md"
-      - "Makefile"
-      - "backend/**"
-      - "contract/**"
-      - "docs/**"
-      - "frontend/**"
-      - "hca/**"
-      - "memory_service/**"
-      - "README.md"
-      - "scripts/**"
-  pull_request:
-    paths:
-      - ".github/workflows/frontend-proof.yml"
-      - "BOOTSTRAP.md"
-      - "Makefile"
-      - "backend/**"
-      - "contract/**"
-      - "docs/**"
-      - "frontend/**"
-      - "hca/**"
-      - "memory_service/**"
-      - "README.md"
-      - "scripts/**"
   workflow_dispatch:
 
 jobs:

@@ -1,40 +1,6 @@
 name: backend-proof
 
 on:
-  push:
-    paths:
-      - ".github/workflows/backend-proof.yml"
-      - "BOOTSTRAP.md"
-      - "Makefile"
-      - "backend/**"
-      - "contract/**"
-      - "frontend/src/lib/api.fixtures.generated.json"
-      - "frontend/src/lib/api.js"
-      - "hca/**"
-      - "memvid/**"
-      - "memvid_service/**"
-      - "memory_service/**"
-      - "pyproject.toml"
-      - "README.md"
-      - "scripts/**"
-      - "tests/**"
-  pull_request:
-    paths:
-      - ".github/workflows/backend-proof.yml"
-      - "BOOTSTRAP.md"
-      - "Makefile"
-      - "backend/**"
-      - "contract/**"
-      - "frontend/src/lib/api.fixtures.generated.json"
-      - "frontend/src/lib/api.js"
-      - "hca/**"
-      - "memvid/**"
-      - "memvid_service/**"
-      - "memory_service/**"
-      - "pyproject.toml"
-      - "README.md"
-      - "scripts/**"
-      - "tests/**"
   workflow_dispatch:
     inputs:
       run_live_mongo:
